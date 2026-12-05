@@ -84,3 +84,13 @@ from_ai = [255 - c for c in orange]
 print(invert(orange) == from_ai)
 
 
+
+def darken (color):
+    """Reduce each color channel to a quarter of its value."""
+    quarter_color = []
+    for channel in color:
+        quarter_color.append(channel // 4)
+    return quarter_color
+
+console.print("darken orange", darken(orange))
+console.print("darken teal", darken(teal))
