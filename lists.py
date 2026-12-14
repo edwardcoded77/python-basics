@@ -20,6 +20,9 @@ for c in orange:
 
 
 teal = [0, 128, 128]
+
+
+
 def show (name, color):
     """Print a color's name and channels, in that color."""
     r, g, b = color
@@ -40,6 +43,14 @@ print(sum(orange))
 console.print("orange", style="rgb(255,165,0)")
 console.print("teal", style="rgb(0,128,128)")
 console.print("jade", style="rgb(98,187,193)")
+
+console.print("\nMonochromatic palette (color2):")
+for name, color in color2:
+    show(name, color)
+
+console.print("\nTertiary palette (color3):")
+for name, color in color3:
+    show(name, color)
 
 
 
