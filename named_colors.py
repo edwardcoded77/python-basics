@@ -1,16 +1,21 @@
 
 
 from palette import colors
-from palette import color2
-from palette import color3
+from palette import colors2
+from palette import colors3
 
-print("########P rinting colors ########## ")
+# colors["gold"] = (255, 215, 0) 
+# colors["navy"] = (0, 0, 128)
+
+
+
+print("######## Printing colors ########## ")
 print(colors["orange"][1])
 print(colors["teal"])
 
 print(colors.keys())
-print(color2.values())
-print(colors.items())
+print(colors2.values())
+print(colors3.items())
 
 for name, color in colors.items():
     print(name, color)
@@ -24,6 +29,7 @@ def high_red(color_dict):
             names.append(name)
     return names
 print(high_red(colors))
+print(f"How many colors high_red keeps: {len(high_red(colors))}")
 
 
 
@@ -50,6 +56,7 @@ def high_green(color_dict):
     return names
 
 print(high_green(colors))
+print(f"How many colors high green keep: {len(high_green(colors))}")
 
 
 
@@ -73,3 +80,7 @@ def dark_colors(color_dict):
     return names
 
 print(dark_colors(colors))
+print(f"How many colors dark colors keep: {len(dark_colors(colors))}")
+
+
+
