@@ -25,3 +25,34 @@ assert clamp(128) == 128
 assert invert([255, 127, 80]) == [0, 128, 175]
 
 print("All tests passed.")
+
+
+
+def darken (color):
+    """Reduce each color channel to a quarter of its value."""
+    quarter_color = []
+    for channel in color:
+        quarter_color.append(channel // 4)
+    return quarter_color
+
+
+
+# console.print("darken orange", darken(orange))
+# console.print("darken teal", darken(teal))
+
+
+
+def darken01(color, amount):
+    """Reduce each color channel by the given amount."""
+    darkened = []
+
+    for channel in color:
+        darkened.append(channel - amount)
+
+    return darkened
+
+assert darken01([200, 100, 50], 50) == [150, 50, 0]
+assert darken01([255, 255, 255], 55) == [200, 200, 200]
+# assert darken01([20, 100, 50], 50) == [0, 50, 0]
+
+print("All tests passed!")
